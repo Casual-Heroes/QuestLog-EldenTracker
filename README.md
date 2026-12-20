@@ -128,7 +128,7 @@ Elden Ring Reforged support includes ERR-only build systems such as enkindling, 
 3. Set the URL to:
 
 ```text
-http://localhost:8765/index.html
+http://127.0.0.1:8765/index.html,
 ```
 
 The tracker starts the local overlay server automatically while the app is running. Size and crop the browser source to fit the overlay layout you want to show.
